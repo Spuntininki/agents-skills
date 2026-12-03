@@ -75,6 +75,8 @@ Install to a specific agent harness environment:
 python3 install.py --target antigravity   # ~/.gemini/config/skills
 python3 install.py --target claude        # ~/.claude/skills
 python3 install.py --target codex         # ~/.codex/skills
+python3 install.py --target copilot       # ~/.copilot/skills (personal GitHub Copilot skills)
+python3 install.py --target copilot-workspace # ./.github/skills (project GitHub Copilot skills)
 python3 install.py --target workspace     # ./.agents/skills (current project)
 python3 install.py --dest /custom/path    # Any custom directory
 ```

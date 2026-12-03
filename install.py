@@ -18,6 +18,8 @@ TARGET_PRESETS = {
     "antigravity": Path.home() / ".gemini" / "config" / "skills",
     "claude": Path.home() / ".claude" / "skills",
     "codex": Path(os.environ.get("CODEX_HOME") or (Path.home() / ".codex")) / "skills",
+    "copilot": Path.home() / ".copilot" / "skills",
+    "copilot-workspace": Path.cwd() / ".github" / "skills",
     "workspace": Path.cwd() / ".agents" / "skills",
 }
 
